@@ -115,6 +115,15 @@
   "repets": [
     {
       "provider": "youtube",
+      "title": "Névrosyne – Répétition rock (2026) – Poulailler's Song (Alain Souchon), extrait et bêtisier",
+      "id": "oIYJri7eABA",
+      "description": "Névrosyne en répétition à Saint-Savournin en 2026 sur Poulailler's Song d'Alain Souchon : un extrait filmé sur le vif avec le son de la table de mixage, puis le bêtisier. Ça caquette sec !",
+      "location": "Saint-Savournin",
+      "year": 2026,
+      "kind": "repetition"
+    },
+    {
+      "provider": "youtube",
       "title": "Névrosyne – Répétition rock (2020) – Extrait studio sur Muse",
       "id": "akJbNe0xp0E",
       "description": "Extrait de répétition studio de Névrosyne en 2020 autour d’un morceau de Muse. Une immersion dans le travail du groupe hors scène.",
