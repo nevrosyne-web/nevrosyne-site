@@ -1,4 +1,11 @@
-[
+[  
+  { "date": "2027-02-25", 
+    "city": "Roquevaire", 
+    "venue": "L'Entrepôtes",
+    "link": "https://lentrepotesconceptstore.fr/",
+    "poster": "affiches/2027_02_25_LEntrepotesRoquevaire.jpg",
+    "posterAlt": "Névrosyne à L'Entrepôtes, Roquevaire — 25 févr. 2027"
+  },
   { "date": "2026-06-20", 
     "city": "Gréasque", 
     "venue": "Le Hangar", 
