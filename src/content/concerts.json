@@ -1,4 +1,9 @@
 [  
+  { "date": "2027-04-17", 
+    "city": "Gardanne", 
+    "venue": "Halle Léo Ferré", 
+    "link": "https://www.facebook.com/VilledeGardanne?locale=fr_FR"
+  },
   { "date": "2027-02-25", 
     "city": "Roquevaire", 
     "venue": "L'Entrepôtes",
